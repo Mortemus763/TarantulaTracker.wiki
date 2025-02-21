@@ -118,7 +118,7 @@ Content-Type: application/json
 
 ---
 
-## **Add a New Tarantula**
+### **Add a New Tarantula**
  **Adds a new tarantula to the user's collection.**
 
 ### **Request**
