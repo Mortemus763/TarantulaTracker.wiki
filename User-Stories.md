@@ -151,10 +151,4 @@ As a logged-in user, I want to complete tasks and have them auto-reset.
   - The system should reset the task based on its frequency.
 - **So that** I can maintain an accurate and effortless care schedule.
 
----
-
-## **📌 Notes**
-- All actions requiring modification (create, edit, delete) should only be available to the logged-in user.
-- Validation should be provided for all form inputs.
-- Navigation should be intuitive and clear.
 
