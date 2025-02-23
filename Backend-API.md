@@ -11,6 +11,7 @@
 
 ### **Successful Response when a user is logged in**
 **Status Code:** `200 OK`
+
 **Headers:**
 ```
 Content-Type: application/json
@@ -28,6 +29,7 @@ Content-Type: application/json
 
 ### **Successful Response when no user is logged in**
 **Status Code:** `200 OK`
+
 **Headers:**
 ```
 Content-Type: application/json
