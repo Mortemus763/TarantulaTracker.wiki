@@ -16,10 +16,9 @@
 ### Favorites 
 - Users should be able to view their list of favorite tarantulas.
 - Users should be able to add a tarantula to their favorites.
-- Users should see and reply comments in the forums.
-
 - Users should be able to remove a tarantula from their favorites.
 
 ### Bonus Features:
 - Users should be able to track feeding schedules, molt dates, and enclosure conditions.
 - Sets a reminder for the user when its time to feed/water the tarantulas.
+- Users should see and reply comments in the forums.
